@@ -23,16 +23,6 @@ public:
         }
         int i = 0 ;
 
-        // if(size < k){
-
-        // }
-        
-        // while(size < k){
-        //     if(v[i].second != 1) ans += v[i].second -1;
-        //     i++;
-        //     if(i == v.size())break;
-
-        // }
         if( size - k < 0) return 0;
         return size - k;
     }
