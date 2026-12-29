@@ -1,18 +1,18 @@
 class Solution {
 public:
     bool isHappy(int n) {
-        int ans = n;
         while(true){
-            n = ans;
-            ans = 0;
-            int temp;
+            int sum = 0;
             while(n){
-                temp = n%10;
-                ans += temp*temp;
+                int temp = n%10;
+                sum += temp*temp;
                 n = n/10;
             }
-            if(ans == 1 || ans < 6) break;
+            n = sum;
+            if(n == 1) return true;
+            if(n <=4)break;
         }
-        return ans == 1 ? true : false;
+        return false;
+        
     }
 };
